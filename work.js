@@ -195,16 +195,16 @@ const WORK = {
   // REID SURMEIER
   // ------------------------------------------------------------------
   "Reid Surmeier": {
-    "01": { link: "", thumbnail: "" }, // Hello World and Algorithmic Drawing
-    "02": { link: "", thumbnail: "" }, // Open GL, Generative Design
-    "03": { link: "", thumbnail: "" }, // Image Processing
-    "04": { link: "", thumbnail: "" }, // 3D Software
+    "01": { link: "https://shader.reidsurmeier.wtf/", thumbnail: "work/reid-surmeier-01.jpg" }, // Hello World and Algorithmic Drawing
+    "02": { link: "https://ctchomework.reidsurmeier.wtf/", thumbnail: "work/reid-surmeier-02.jpg" }, // Open GL, Generative Design
+    "03": { link: "https://homework.reidsurmeier.wtf/week-3/", thumbnail: "work/reid-surmeier-03.jpg" }, // Image Processing
+    "04": { link: "https://homework.reidsurmeier.wtf/week-4/", thumbnail: "work/reid-surmeier-04.jpg" }, // 3D Software
     "05": { link: "", thumbnail: "" }, // Parametric 3D and Simulation
     "06": { link: "", thumbnail: "" }, // Intro to User Interfaces
     "07": { link: "", thumbnail: "" }, // UX
-    "08": { link: "", thumbnail: "" }, // Games as Interfaces
+    "08": { link: "https://gamectc3.reidsurmeier.wtf/c7e0f928?lighting=baked", thumbnail: "work/reid-surmeier-08.jpg" }, // Games as Interfaces
     "09": { link: "", thumbnail: "" }, // HID
-    "10": { link: "", thumbnail: "" }, // Final Project
+    "10": { link: "https://justpainting.wtf/", thumbnail: "work/reid-surmeier-10.jpg" }, // Final Project
   },
 
   // ------------------------------------------------------------------
