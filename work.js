@@ -113,16 +113,16 @@ const WORK = {
   // NOAH CHA
   // ------------------------------------------------------------------
   "Noah Cha": {
-    "01": { link: "https://noahcha0907.github.io/CFGI-cha/week1.html", thumbnail: "" }, // Hello World and Algorithmic Drawing
-    "02": { link: "https://noahcha0907.github.io/CFGI-cha/week2.html", thumbnail: "" }, // Open GL, Generative Design
+    "01": { link: "https://noahcha0907.github.io/CFGI-cha/week1.html", thumbnail: "work/noah-cha-01.jpg" }, // Hello World and Algorithmic Drawing
+    "02": { link: "https://noahcha0907.github.io/CFGI-cha/week2.html", thumbnail: "work/noah-cha-02.jpg" }, // Open GL, Generative Design
     "03": { link: "https://noahcha0907.github.io/CFGI-cha/week3.html", thumbnail: "work/project-3.jpg" }, // Image Processing
     "04": { link: "https://noahcha0907.github.io/CFGI-cha/blender-experiment-1.html", thumbnail: "" }, // 3D Software
     "05": { link: "https://noahcha0907.github.io/CFGI-cha/week5.html", thumbnail: "" }, // Parametric 3D and Simulation
     "06": { link: "https://noahcha0907.github.io/CFGI-cha/week6.html", thumbnail: "" }, // Intro to User Interfaces
     "07": { link: "", thumbnail: "" }, // UX
-    "08": { link: "", thumbnail: "" }, // Games as Interfaces
+    "08": { link: "https://noahcha0907.github.io/Owl/app/game/", thumbnail: "work/noah-cha-08.jpg" }, // Games as Interfaces
     "09": { link: "", thumbnail: "" }, // HID
-    "10": { link: "", thumbnail: "" }, // Final Project
+    "10": { link: "https://noahcha0907.github.io/SpatialPaint/", thumbnail: "work/noah-cha-10.jpg" }, // Final Project
   },
 
   // ------------------------------------------------------------------
