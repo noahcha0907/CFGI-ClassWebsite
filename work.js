@@ -104,9 +104,9 @@ const WORK = {
     "05": { link: "https://cornercreature.github.io/CTC-2156-01_Nicole/assign4/index.html", thumbnail: "" }, // Parametric 3D and Simulation
     "06": { link: "https://cornercreature.github.io/CTC-2156-01_Nicole/assign5/index.html", thumbnail: "" }, // Intro to User Interfaces
     "07": { link: "", thumbnail: "" }, // UX
-    "08": { link: "", thumbnail: "" }, // Games as Interfaces
+    "08": { link: "https://cornercreature.github.io/cfghfinal-buglab/game/", thumbnail: "" }, // Games as Interfaces
     "09": { link: "", thumbnail: "" }, // HID
-    "10": { link: "", thumbnail: "" }, // Final Project
+    "10": { link: "https://cornercreature.github.io/cfghfinal-buglab/game/", thumbnail: "" }, // Final Project
   },
 
   // ------------------------------------------------------------------
